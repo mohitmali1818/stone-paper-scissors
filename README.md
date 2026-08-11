@@ -4,7 +4,8 @@ An interactive Stone Paper Scissors game built using HTML, CSS and JavaScript.
 
 ## 📸 Preview
 
-![Stone Paper Scissors](screenshot.png)
+![Stone Paper Scissors](stone-paper-scissor1.png)
+![Stone Paper Scissors](stone-paper-scissor2.png)
 
 ## ✨ Features
 
